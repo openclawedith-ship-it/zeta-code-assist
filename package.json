@@ -1,0 +1,22 @@
+{
+  "name": "zeta-code-assist",
+  "displayName": "ZETA Code Assist",
+  "description": "AI-powered code generation, analysis, and completion",
+  "version": "1.0.0",
+  "publisher": "zeta-infinity",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["AI", "Programming Languages"],
+  "activationEvents": ["onLanguage:python", "onLanguage:javascript", "onLanguage:typescript"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "zeta.generate", "title": "ZETA: Generate Code" },
+      { "command": "zeta.analyze", "title": "ZETA: Analyze Code" },
+      { "command": "zeta.explain", "title": "ZETA: Explain Code" }
+    ],
+    "keybindings": [
+      { "command": "zeta.generate", "key": "ctrl+shift+g", "mac": "cmd+shift+g" }
+    ]
+  },
+  "repository": { "type": "git", "url": "https://github.com/openclawedith-ship-it/zeta-code-assist" }
+}
